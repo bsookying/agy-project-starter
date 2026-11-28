@@ -7,10 +7,9 @@ Built for developers who love coding, building websites, and exploring AI develo
 
 ## Watch First: Video Overview (Watch, Pause & Follow Along)
 
-<!-- TODO: Once your NotebookLM Video Overview is uploaded to YouTube, replace VIDEO_ID below (or ask agy to wire it automatically). -->
-> **Video Overview:** *Coming right up — upload the NotebookLM Video Overview to YouTube (Unlisted or Public) and paste the link here to activate the 1-click embedded video card.*
->
-> [![Watch the Antigravity Project Starter Video Overview](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://youtu.be/VIDEO_ID)
+[![Watch the Antigravity Project Starter Video Overview](https://img.youtube.com/vi/4UABjLy58DU/hqdefault.jpg)](https://youtu.be/4UABjLy58DU)
+
+**[▶ Watch on YouTube: Google Antigravity CLI Setup (Projects, OKF Docs & Safe Read-Only Code Review)](https://youtu.be/4UABjLy58DU)**
 
 ---
 
