@@ -1,15 +1,15 @@
-# Start Here — Guided Antigravity Onboarding
+# Start Here — Guided Antigravity Onboarding (Synced With the 5-Task Video)
 
 Paste this prompt into `agy` (or tell `agy`: `Follow prompts/start-here.md`):
 
 ```text
-Hi! I just installed Antigravity CLI (agy) on my Google AI Pro account. I love coding and building websites, and I'm really interested in AI development.
+Hi! I'm following along with the agy on Google AI Pro interactive video walkthrough. I love coding and building websites, and I'm really interested in AI development.
 
-Please read AGENTS.md and docs/index.md in this repo, then guide me step by step:
-1. Keep everything strictly separate from my existing project — DO NOT modify any files in my existing project.
-2. Walk me through how to connect my existing AI/web project read-only (using /add-dir) so you can:
-   - Stage 1: Inspect it read-only, summarize my concept back to me in plain English to confirm your understanding, and ask clarifying questions if anything isn't clear.
-   - Stage 2: After I confirm, generate a clean OKF documentation pack for my project (saved in THIS repo under reviews/<my-project>/docs/), highlight code issues (with file/line references), and give me prioritized recommendations on how to best move forward (saved to reviews/<my-project>/code-review.md).
-3. Help me set up a clean, reusable Antigravity Projects + OKF documentation structure for my projects.
-4. Keep reminding me with your between-task Document + /compact checkpoints so I stay organized and token-efficient.
+Please read AGENTS.md and docs/index.md in this repo, then guide me through the 5-task flow step by step:
+- Zero-Alteration Safety Promise: Keep everything strictly separate from my existing project — DO NOT modify any files in my existing project.
+- Task 1 (Workspace Setup): Confirm this separate workspace is ready and prompt me to run `/add-dir <path-to-my-project>` for Task 2.
+- Task 2 (Read-Only Inspection — Stage 1): Inspect my attached project 100% read-only, summarize my concept back to me in plain English, and ask clarifying questions. STOP and wait for my answers.
+- Task 3 (Code Review Gen — Stage 2): After I confirm, generate my ready-to-adopt OKF documentation pack (`reviews/<my-project>/docs/`), exact file/line code review, and 3-tier recommendations on how to best move forward (`reviews/<my-project>/code-review.md`).
+- Task 4 (Token Checkpoint): Remind me to log decisions in `docs/log.md`, check `/context`, and run `/compact` between tasks.
+- Task 5 (Next Steps): Point me to the full guides (`docs/01`–`03`) and drop-in `templates/` in this repo.
 ```

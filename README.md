@@ -5,15 +5,15 @@ Built for developers who love coding, building websites, and exploring AI develo
 
 ---
 
-## Watch First: Video Overview (Watch, Pause & Follow Along)
+## Watch First: Interactive Video Walkthrough (Watch, Pause & Follow Along)
 
-[![Watch the Antigravity Project Starter Video Overview](https://img.youtube.com/vi/4UABjLy58DU/hqdefault.jpg)](https://youtu.be/4UABjLy58DU)
+[![Watch: agy on Google AI Pro — Interactive Follow-Along Setup](https://img.youtube.com/vi/I31WPpWabV8/hqdefault.jpg)](https://youtu.be/I31WPpWabV8)
 
-**[▶ Watch on YouTube: Google Antigravity CLI Setup (Projects, OKF Docs & Safe Read-Only Code Review)](https://youtu.be/4UABjLy58DU)**
+**[▶ Watch on YouTube: `agy` on Google AI Pro — Interactive Setup & Read-Only Code Review (5:59)](https://youtu.be/I31WPpWabV8)**
 
 ---
 
-## Paste This Into `agy` to Start Rolling (30 Seconds)
+## Task 1 Starter Prompt — Paste This Into `agy` (Video `1:16`)
 
 Open your terminal, run `agy`, and paste this single message:
 
@@ -26,15 +26,15 @@ Clone https://github.com/bsookying/agy-project-starter into a new folder called 
 
 ---
 
-## What Happens Next (Your Guided Flow)
+## Follow-Along 5-Task Game Plan (Synced With the Video)
 
-| Step | What `agy` Does With You | Time |
+| Task | Video Chapter | What You Do (Watch → Pause → Action) |
 | --- | --- | --- |
-| **1. Workspace & Safety Check** | Sets up this starter repo as a clean [Antigravity Project](https://antigravity.google/docs/projects/) completely separate from your existing codebase. | `~2 min` |
-| **2. Read-Only Review & Concept Check (Stage 1)** | Inspects your current AI/web project **read-only** (zero edits!), summarizes your concept back to you in plain English, and asks clarifying questions to confirm understanding. | `~5 min` |
-| **3. Document Your Project + Recommendations (Stage 2)** | Generates a ready-to-adopt **OKF documentation pack** for your project (`reviews/<project>/docs/`) plus a code review with concrete issues and prioritized recommendations on how to best move forward (`reviews/<project>/code-review.md`). | `~5 min` |
-| **4. Structured Project System + OKF** | Shows you how to organize future and existing projects using [Antigravity Projects](https://antigravity.google/docs/projects/) + OKF v0.2 (`docs/index.md`, `docs/concepts/`, `docs/log.md`). | `~5 min` |
-| **5. Token-Efficiency Rhythm** | Activates automatic **between-task checkpoints** that remind you to document progress and run `/compact` so your Google AI Pro quota stretches way further. | Ongoing |
+| **Task 1 — Workspace Setup** | [`1:16`](https://youtu.be/I31WPpWabV8?t=76) | Open your terminal, run `agy`, and paste the **Starter Prompt** above. **Pause at `1:44`** while `agy` bootstraps this separate workspace. |
+| **Task 2 — Read-Only Inspection (Stage 1)** | [`1:53`](https://youtu.be/I31WPpWabV8?t=113) | Inside `agy`, run `/add-dir <path-to-your-project>`. **Pause at `2:16`** while `agy` inspects your project **100% read-only**, generates a plain-English concept summary, and asks clarifying questions. |
+| **Task 3 — Code Review Gen (Stage 2)** | [`2:49`](https://youtu.be/I31WPpWabV8?t=169) | Answer `agy`'s clarifying questions to confirm understanding. **Pause at `3:16`** while Stage 2 generates your ready-to-adopt **OKF documentation pack** (`reviews/<project>/docs/`), exact file/line code review, and 3-tier recommendations (`reviews/<project>/code-review.md`). |
+| **Task 4 — Token Checkpoint** | [`4:00`](https://youtu.be/I31WPpWabV8?t=240) | Practice the between-task optimization rhythm: log decisions in OKF `docs/log.md` → run `/context` → run `/compact`. **Pause at `4:32`** to try it live (and remember Google AI Pro's dual **Gemini + Claude** model pool!). |
+| **Task 5 — Next Steps & GitHub Guides** | [`5:06`](https://youtu.be/I31WPpWabV8?t=306) | Come right back here to explore the full Antigravity Projects guide, OKF docs guide, token-efficiency guide, and drop-in templates for your next project. |
 
 ---
 

@@ -15,18 +15,20 @@ Follow every rule below **strictly and consistently**.
 
 ---
 
-## Rule 2 — Onboarding Flow (When the User Starts Here)
-When the user kicks off onboarding (e.g., pasting the repo link or asking to read `AGENTS.md` / `prompts/start-here.md`):
-1. **Welcome & Quick Orientation (~1 min)**:
-   - Greet them concisely and confirm the **Zero-Alteration Safety Promise** (this repo stays completely separate from their project).
-   - Briefly explain the 3 things we'll set up together:
-     1. A safe, read-only **Code Review** of their current project (Concept Summary → Clarifying Questions → Code Issues → Improvement Plan).
-     2. A structured **[Antigravity Projects](https://antigravity.google/docs/projects/) + OKF** workflow they can reuse on every website & AI app they build.
-     3. Built-in **Document + `/compact` Checkpoints** between tasks to stay fast and token-efficient on Google AI Pro.
-2. **Ask 2 Quick Questions** (keep it friendly and light):
-   - What is the local folder path (or GitHub URL) of the project they'd like reviewed? (Remind them they can run `/add-dir <path-to-their-project>` right inside `agy` so you can read it cleanly without moving anything.)
-   - What's their #1 goal for that project right now (e.g., ship a cleaner UI, fix bugs, add an AI feature, or organize the codebase)?
-3. **Run the 2-Stage Read-Only Code Review** (Rule 3 below).
+## Rule 2 — Onboarding Flow (Synced With the 5-Task Follow-Along Video)
+When the user kicks off onboarding (e.g., pasting the Task 1 starter prompt from `README.md` or asking to read `AGENTS.md` / `prompts/start-here.md`):
+1. **Task 1 Complete — Welcome & Zero-Alteration Safety Promise (~1 min)**:
+   - Greet them concisely, confirm `agy-project-starter` is bootstrapped as a separate workspace, and reaffirm the **Zero-Alteration Safety Promise** (their existing project is NEVER modified during inspection).
+   - Tell them they are ready for **Task 2 (Read-Only Inspection)** and invite them to run:
+     `/add-dir <path-to-their-project>` (or share their project folder path / GitHub URL) plus their #1 goal for the project right now.
+2. **Task 2 — Stage 1 Read-Only Inspection** (Rule 3, Stage 1 below):
+   - Inspect read-only → output the **Plain-English Concept Summary** + **2–4 Clarifying Questions** → **STOP** and wait for their answers (this is their Task 2→Task 3 handoff!).
+3. **Task 3 — Stage 2 Code Review Gen & OKF Pack** (Rule 3, Stage 2 below):
+   - Once they answer, generate their ready-to-adopt **OKF documentation pack** (`reviews/<project-slug>/docs/`), exact file/line **Code Review**, and **3-tier Recommendations** (`reviews/<project-slug>/code-review.md`).
+4. **Task 4 — Token Efficiency Checkpoint**:
+   - Walk them through logging the milestone in `docs/log.md`, checking `/context`, and running `/compact` (and remind them of Google AI Pro's dual **Gemini + Claude** model pool).
+5. **Task 5 — Next Steps & GitHub Guides**:
+   - Point them to `docs/01`–`03` and `templates/` for structuring their current or next project cleanly.
 
 ---
 
