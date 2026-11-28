@@ -13,16 +13,26 @@ Built for developers who love coding, building websites, and exploring AI develo
 
 ---
 
-## Task 1 Starter Prompt — Paste This Into `agy` (Video `1:16`)
+## Task 1 — Clone Locally, Launch `agy` & Paste the Starter Prompt (Video `1:16`)
 
-Open your terminal, run `agy`, and paste this single message:
+### 1. Copy this repo locally (in a separate folder from your existing project)
+Open your terminal (Mac Terminal or Windows PowerShell) and run:
 
-```text
-Clone https://github.com/bsookying/agy-project-starter into a new folder called agy-project-starter (separate from my existing project), read its AGENTS.md and prompts/start-here.md, and guide me through onboarding step by step. Do not modify any files in my existing project.
+```bash
+git clone https://github.com/bsookying/agy-project-starter.git
+cd agy-project-starter
+agy
 ```
 
-> **Already cloned this repo?** Just `cd agy-project-starter`, run `agy`, and type:
-> `Read AGENTS.md and start onboarding.`
+### 2. Paste this starter prompt into `agy`
+Once `agy` opens inside `agy-project-starter`, paste this single message:
+
+```text
+Read AGENTS.md and prompts/start-here.md, and guide me through onboarding step by step. Do not modify any files in my existing project.
+```
+
+> **Didn't clone first?** If you already have `agy` open in another folder, paste:  
+> `Clone https://github.com/bsookying/agy-project-starter into a new folder called agy-project-starter (separate from my existing project), read its AGENTS.md and prompts/start-here.md, and guide me through onboarding step by step. Do not modify any files in my existing project.`
 
 ---
 
@@ -30,7 +40,7 @@ Clone https://github.com/bsookying/agy-project-starter into a new folder called 
 
 | Task | Video Chapter | What You Do (Watch → Pause → Action) |
 | --- | --- | --- |
-| **Task 1 — Workspace Setup** | [`1:16`](https://youtu.be/I31WPpWabV8?t=76) | Open your terminal, run `agy`, and paste the **Starter Prompt** above. **Pause at `1:44`** while `agy` bootstraps this separate workspace. |
+| **Task 1 — Workspace Setup** | [`1:16`](https://youtu.be/I31WPpWabV8?t=76) | Clone `agy-project-starter` locally (`git clone` → `cd agy-project-starter`), run `agy`, and paste the **Starter Prompt** above. **Pause at `1:44`** while `agy` bootstraps this separate workspace. |
 | **Task 2 — Read-Only Inspection (Stage 1)** | [`1:53`](https://youtu.be/I31WPpWabV8?t=113) | Inside `agy`, run `/add-dir <path-to-your-project>`. **Pause at `2:16`** while `agy` inspects your project **100% read-only**, generates a plain-English concept summary, and asks clarifying questions. |
 | **Task 3 — Code Review Gen (Stage 2)** | [`2:49`](https://youtu.be/I31WPpWabV8?t=169) | Answer `agy`'s clarifying questions to confirm understanding. **Pause at `3:16`** while Stage 2 generates your ready-to-adopt **OKF documentation pack** (`reviews/<project>/docs/`), exact file/line code review, and 3-tier recommendations (`reviews/<project>/code-review.md`). |
 | **Task 4 — Token Checkpoint** | [`4:00`](https://youtu.be/I31WPpWabV8?t=240) | Practice the between-task optimization rhythm: log decisions in OKF `docs/log.md` → run `/context` → run `/compact`. **Pause at `4:32`** to try it live (and remember Google AI Pro's dual **Gemini + Claude** model pool!). |
