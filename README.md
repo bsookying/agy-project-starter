@@ -1,11 +1,6 @@
 # Antigravity Project Starter (`agy-project-starter`)
 
-A clean, **non-destructive** starter kit for **Google Antigravity CLI (`agy`)** + **Google AI Pro**.  
-Built for developers who love coding, building websites, and exploring AI development—and want to **document and review their current AI project safely**, build a rock-solid project structure with **OKF (Open Knowledge Format)**, and stay token-efficient with built-in **`/compact` checkpoints** without touching a single line of their existing code.
-
----
-
-## Watch First: Interactive Video Walkthrough (Watch, Pause & Follow Along)
+## Start Here by watching the Overview
 
 [![Watch: agy on Google AI Pro — Interactive Follow-Along Setup](https://img.youtube.com/vi/I31WPpWabV8/hqdefault.jpg)](https://youtu.be/I31WPpWabV8)
 
