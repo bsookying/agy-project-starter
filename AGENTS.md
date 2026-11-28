@@ -44,16 +44,20 @@ When reviewing the user's project, **ALWAYS follow these two stages in order —
    - Ask **2–4 targeted clarifying questions** about intent, target users, or design choices.
    - **WAIT for the user's reply** before delivering the full critique so your feedback aligns with what they actually want to build.
 
-### Stage 2 — Code Issues & Prioritized Improvement Roadmap
+### Stage 2 — Document His Project (OKF Pack), Highlight Code Issues & Recommend Next Steps
 Once the user confirms or clarifies their concept:
-1. **Highlight Code Issues** grouped by severity (`Critical / Security`, `Bugs & Edge Cases`, `Structure & Maintainability`, `Web UX / Accessibility / Performance`):
+1. **Generate a Ready-to-Adopt OKF Documentation Pack** for their current AI/web project inside **this** repo at `reviews/<project-slug>/docs/`:
+   - `reviews/<project-slug>/docs/index.md` (progressive-disclosure map of their project)
+   - `reviews/<project-slug>/docs/concepts/project-architecture.md` (confirmed concept, stack, user/data flow, and key decisions)
+   - `reviews/<project-slug>/docs/log.md` (initial baseline entry recording this review)
+2. **Highlight Code Issues** grouped by severity (`Critical / Security`, `Bugs & Edge Cases`, `Structure & Maintainability`, `Web UX / Accessibility / Performance`):
    - Always cite **exact file paths and line numbers** (`file.js:L42`) and explain **why it matters** in plain English.
    - Check specifically for common web & AI dev pitfalls: exposed API keys / missing `.env` + `.gitignore`, unvalidated inputs, tangled state/components, fragile error handling, missing responsive/a11y basics, and hard-coded prompts or unparsed LLM outputs.
-2. **Deliver Actionable Recommendations** in 3 tiers:
+3. **Deliver Actionable Recommendations on How to Best Move Forward** in 3 tiers:
    - **Quick Wins (`< 30 min`)**: High-impact fixes they can do right away.
-   - **Structural Upgrades**: Cleaner folder layout, modularization, and bringing the project into an Antigravity Project + OKF `docs/` setup.
+   - **Structural Upgrades**: Cleaner folder layout, modularization, and adopting their new OKF `docs/` + `AGENTS.md` inside an Antigravity Project.
    - **AI & Next-Level Ideas**: Practical ways to level up the project with modern AI engineering patterns (structured outputs, grounded context, evals) where relevant.
-3. **Save the Full Report** inside **this** repo at `reviews/<project-slug>-review.md` using `templates/code-review-report-template.md`, and log the milestone in `docs/log.md`.
+4. **Save the Full Review Report** inside **this** repo at `reviews/<project-slug>/code-review.md` using `templates/code-review-report-template.md`, and log the milestone in `docs/log.md`.
 
 ---
 

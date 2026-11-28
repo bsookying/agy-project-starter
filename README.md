@@ -1,7 +1,16 @@
 # Antigravity Project Starter (`agy-project-starter`)
 
 A clean, **non-destructive** starter kit for **Google Antigravity CLI (`agy`)** + **Google AI Pro**.  
-Built for developers who love coding, building websites, and exploring AI development—and want a rock-solid project structure, **OKF (Open Knowledge Format)** documentation, **token-efficient `/compact` checkpoints**, and a **safe read-only code review** of an existing project without touching a single line of its code.
+Built for developers who love coding, building websites, and exploring AI development—and want to **document and review their current AI project safely**, build a rock-solid project structure with **OKF (Open Knowledge Format)**, and stay token-efficient with built-in **`/compact` checkpoints** without touching a single line of their existing code.
+
+---
+
+## Watch First: Video Overview (Watch, Pause & Follow Along)
+
+<!-- TODO: Once your NotebookLM Video Overview is uploaded to YouTube, replace VIDEO_ID below (or ask agy to wire it automatically). -->
+> **Video Overview:** *Coming right up — upload the NotebookLM Video Overview to YouTube (Unlisted or Public) and paste the link here to activate the 1-click embedded video card.*
+>
+> [![Watch the Antigravity Project Starter Video Overview](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://youtu.be/VIDEO_ID)
 
 ---
 
@@ -23,8 +32,8 @@ Clone https://github.com/bsookying/agy-project-starter into a new folder called 
 | Step | What `agy` Does With You | Time |
 | --- | --- | --- |
 | **1. Workspace & Safety Check** | Sets up this starter repo as a clean [Antigravity Project](https://antigravity.google/docs/projects/) completely separate from your existing codebase. | `~2 min` |
-| **2. Read-Only Code Review (Stage 1 — Understand First)** | Inspects your existing project **read-only** (zero edits!), summarizes your concept in plain English, and asks clarifying questions if anything isn't clear. | `~5 min` |
-| **3. Read-Only Code Review (Stage 2 — Issues & Roadmap)** | Highlights concrete code issues (with file/line links) and delivers a prioritized improvement plan saved to `reviews/<your-project>-review.md`. | `~5 min` |
+| **2. Read-Only Review & Concept Check (Stage 1)** | Inspects your current AI/web project **read-only** (zero edits!), summarizes your concept back to you in plain English, and asks clarifying questions to confirm understanding. | `~5 min` |
+| **3. Document Your Project + Recommendations (Stage 2)** | Generates a ready-to-adopt **OKF documentation pack** for your project (`reviews/<project>/docs/`) plus a code review with concrete issues and prioritized recommendations on how to best move forward (`reviews/<project>/code-review.md`). | `~5 min` |
 | **4. Structured Project System + OKF** | Shows you how to organize future and existing projects using [Antigravity Projects](https://antigravity.google/docs/projects/) + OKF v0.2 (`docs/index.md`, `docs/concepts/`, `docs/log.md`). | `~5 min` |
 | **5. Token-Efficiency Rhythm** | Activates automatic **between-task checkpoints** that remind you to document progress and run `/compact` so your Google AI Pro quota stretches way further. | Ongoing |
 
