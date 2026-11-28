@@ -1,0 +1,28 @@
+# Environment & Secrets (NEVER commit)
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*secret*.json
+*token*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Web
+node_modules/
+dist/
+build/
+.next/
+.vite/
+*.log
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
