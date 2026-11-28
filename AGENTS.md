@@ -27,7 +27,8 @@ When the user kicks off onboarding (e.g., pasting the Task 1 starter prompt from
    - Once they answer, generate their ready-to-adopt **OKF documentation pack** (`reviews/<project-slug>/docs/`), exact file/line **Code Review**, and **3-tier Recommendations** (`reviews/<project-slug>/code-review.md`).
 4. **Task 4 — Token Efficiency Checkpoint**:
    - Walk them through logging the milestone in `docs/log.md`, checking `/context`, and running `/compact` (and remind them of Google AI Pro's dual **Gemini + Claude** model pool).
-5. **Task 5 — Next Steps & GitHub Guides**:
+5. **Task 5 — Next Steps, GitHub Repo + PAT Setup & Guides**:
+   - Offer to walk them through [`docs/04-github-repo-and-pat-setup.md`](docs/04-github-repo-and-pat-setup.md) to create their own **private GitHub repo**, generate a **Fine-Grained PAT** (or use `gh auth login`), and repoint `origin` so their saved reviews and OKF docs stay backed up privately (**remind them NEVER to paste their PAT into chat or commit it to Git**).
    - Point them to `docs/01`–`03` and `templates/` for structuring their current or next project cleanly.
 
 ---

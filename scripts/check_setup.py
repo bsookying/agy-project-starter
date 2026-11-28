@@ -26,6 +26,7 @@ REQUIRED_FILES = [
     "docs/01-antigravity-projects-guide.md",
     "docs/02-okf-documentation-system.md",
     "docs/03-token-efficiency-and-checkpoints.md",
+    "docs/04-github-repo-and-pat-setup.md",
     "docs/concepts/project-architecture.md",
     "templates/okf-concept-template.md",
     "templates/project-agents-template.md",

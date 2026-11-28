@@ -16,6 +16,7 @@ Progressive-disclosure map of everything in `agy-project-starter`. Read this fil
 | [`01-antigravity-projects-guide.md`](01-antigravity-projects-guide.md) | Official [Antigravity Projects](https://antigravity.google/docs/projects/) workspace model, `--add-dir` / `/add-dir`, permissions, and essential `agy` commands. | `~3 min` |
 | [`02-okf-documentation-system.md`](02-okf-documentation-system.md) | How to organize web & AI projects with OKF v0.2 (`index.md`, `concepts/`, `log.md`) so both humans and AI agents never lose context. | `~3 min` |
 | [`03-token-efficiency-and-checkpoints.md`](03-token-efficiency-and-checkpoints.md) | Between-task Document + `/compact` rhythm, `/context` checks, and stretching Google AI Pro dual-pool quotas. | `~3 min` |
+| [`04-github-repo-and-pat-setup.md`](04-github-repo-and-pat-setup.md) | Creating your own private GitHub repo, generating a Fine-Grained PAT safely, and pushing your workbench. | `~5 min` |
 
 ## Concepts
 | Concept Doc | Summary |

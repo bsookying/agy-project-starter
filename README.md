@@ -54,6 +54,7 @@ Clone https://github.com/bsookying/agy-project-starter into a new folder called 
 - [`docs/01-antigravity-projects-guide.md`](docs/01-antigravity-projects-guide.md) — Practical guide to [Antigravity Projects](https://antigravity.google/docs/projects/), `--add-dir`, permissions, and essential `agy` slash commands.
 - [`docs/02-okf-documentation-system.md`](docs/02-okf-documentation-system.md) — How to keep lightweight, AI-friendly project docs that stop context drift.
 - [`docs/03-token-efficiency-and-checkpoints.md`](docs/03-token-efficiency-and-checkpoints.md) — Mastering `/context`, `/compact`, `/planning`, and Google AI Pro's dual Gemini + Claude quota pools.
+- [`docs/04-github-repo-and-pat-setup.md`](docs/04-github-repo-and-pat-setup.md) — Step-by-step guide to creating your own **private GitHub repo**, generating a **Fine-Grained PAT** safely, and pushing your workbench.
 - [`templates/`](templates/) — Drop-in templates for `AGENTS.md`, OKF concepts, and code review reports.
 - [`scripts/check_setup.py`](scripts/check_setup.py) — Zero-dependency Python health check to verify your OKF docs and `.gitignore` hygiene.
 
