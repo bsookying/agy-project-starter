@@ -18,7 +18,7 @@ Built for developers who love coding, building websites, and exploring AI develo
 Open your terminal, run `agy`, and paste this single message:
 
 ```text
-Clone https://github.com/bsookying/agy-project-starter into a new folder called agy-project-starter (separate from my existing project), read its AGENTS.md and prompts/start-here.md, and guide me through onboarding step by step. Do not modify any files in my existing project.
+Clone https://github.com/bsookying/agy-project-starter into a new folder called agy-project-starter, read its AGENTS.md and prompts/start-here.md, and start onboarding. Next, ask me which coding project I want you to review (via /add-dir)—when I share it, inspect it 100% read-only and never alter any of its files.
 ```
 
 > **Prefer to clone manually first?** Run `git clone https://github.com/bsookying/agy-project-starter.git && cd agy-project-starter && agy`, then type `Read AGENTS.md and start onboarding.`
